@@ -1,0 +1,20 @@
+POST http://localhost:5000/api/Sales HTTP/1.1
+content-type: application/json
+
+{
+  "title": "Education Fees",
+  "amount": 20000,
+  "type": "Expense",
+  "category": "Study",
+  "description": "College semester fees",
+  "date": "2026-06-25",
+  "paymentMethod": "Cash"
+}
+###
+GET http://localhost:5000/api/Sales
+###
+GET http://localhost:5000/api/Sales/6b151a35ff364fcfb6343808
+###
+DELETE http://localhost:5000/api/Sales/6b151a62ff364fcfb634380b
+###
+PATCH 
